@@ -1,24 +1,24 @@
 # NoteBuddy for Windows PC
 
-**NoteBuddy** is a fast, 144Hz note-taking & PDF study studio built for Windows 10/11 and Graphic Pencil / stylus workflows — featuring the Lite Ink & Memory Engine (5× lower GPU RAM), 6-pen studio with restored SoftPaint Pen, Viewport-Clipped 400% HiDPI Zoom, Word-style Edit PDF mode, Subjects & Folders, Full Screen mode, and automatic updates.
+**NoteBuddy** is a fast, 144Hz note-taking & PDF study studio built for Windows 10/11 and Graphic Pencil / stylus workflows — featuring silky Bezier supersampled ink, Audio-Synced Handwriting, Scientific Calculator & 2D Grapher, Instant Shape Snap + Angle Rotation Editor, Laser & Study Masking Tape, Customizable Notebook Covers, Dedicated Pencil & Rainbow Pen, Word-style Edit PDF mode, and automatic updates.
 
-> **Direct Download:** [**Download Latest Release (v1.7.4.5 for Windows)**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest)
+> **Direct Download:** [**Download Latest Release (v1.7.5 for Windows)**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest)
 
 ---
 
-## Highlights (v1.7.4.5)
+## Highlights (v1.7.5)
 
-- **Lite Engine & 5× Lower GPU RAM:** Adaptive canvas bounds, single-entry paper bitmap caching, tighter scroll eviction, and streamlined WebView2 GPU flags drop memory footprint dramatically.
-- **Restored SoftPaint Pen (6-Pen Studio):** **SoftPaint Pen** joins Fountain, Calligraphy, Ballpoint, Fineliner & shaded Graphite Pencil — with faster pointer-locked live ribbons for ultra-snappy writing.
-- **Crisp 400% Viewport-Clipped HiDPI Zoom:** Dynamically renders only the visible zoomed viewport slice at native Retina DPR so strokes remain razor-sharp at every zoom level.
-- **Fixed Narrow-Window Full Screen (`F11`) & Free-Drag Duck Buddy:** Smooth full-screen toggling at any window width plus click-and-drag Duck Study Buddy positioning anywhere on screen.
-- **Built-In Auto-Updates:** Automatically checks NoteBuddy's official locked GitHub update feed so new versions install cleanly without losing your notes.
+- **Rebuilt Bezier Spline & 2.25× Supersampled Ink:** Eliminates ribbon pinching and pixelation across 1080p monitors & 400% zoom — SoftPaint, Fountain, Ballpoint, Calligraphy, Fineliner, and prismatic **Rainbow Pen**, plus a dedicated **Graphite Pencil** button right on the main toolbar!
+- **Audio-Synced Handwriting:** Record lectures inside any note and tap any word or stroke later with **🎧 Tap Ink** to jump right back to that exact moment in the audio.
+- **Instant Shape Snap + Angle Rotation Editor:** Snaps in ~210ms with a draggable rotation handle, line endpoint handles, `±15°` nudge buttons, and an exact degree slider/input.
+- **Scientific Calculator & 2D Grapher:** Floating draggable trig/log calculator and interactive multi-curve `f(x)` plotter that inserts formulas and crisp graphs straight into your notes.
+- **Laser Pointer, Study Masking Tape & Custom Covers:** Present with glowing laser trails, hide answers under interactive Study Tape (tap to peek!), and personalize notebooks with 9 designer cover templates.
 
 ---
 
 ## Installation Instructions (Windows 10 / 11)
 
-1. Open the [**Latest Release**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest) page and download **`NoteBuddy-PC-v1.7.4.5-Windows.zip`**.
+1. Open the [**Latest Release**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest) page and download **`NoteBuddy-PC-v1.7.5-Windows.zip`**.
 2. Verify the download integrity using the official SHA-256 checksum (optional, recommended).
 3. Right-click the `.zip` file → **Extract All...** into a folder (for example, `C:\Users\<YourName>\Apps\NoteBuddy`).
 4. Double-click **`NoteBuddy.exe`** to launch NoteBuddy.
@@ -31,13 +31,13 @@
 To confirm your downloaded file is official and unmodified, run this command in PowerShell:
 
 ```powershell
-Get-FileHash .\NoteBuddy-PC-v1.7.4.5-Windows.zip -Algorithm SHA256
+Get-FileHash .\NoteBuddy-PC-v1.7.5-Windows.zip -Algorithm SHA256
 ```
 
 Compare the output against [`SHA256SUMS.txt`](./SHA256SUMS.txt) and the Release notes:
 
-- **`NoteBuddy-PC-v1.7.4.5-Windows.zip`:** `6BFEBFCFF11183D3F35EFC0F94CF59FA03B8DBBC569F3767BF43C9852D6F1E28`
-- **`NoteBuddy.exe` (extracted):** `3B0F47CB27946CD47F43C3387EF54E4EDED1DF861C5EBB4D9C74A7BCB7D871D7`
+- **`NoteBuddy-PC-v1.7.5-Windows.zip`:** `642A777BCB1D5733A8038C969B961A6EE9714C5946B76D16A1198CFEFCFA20B8`
+- **`NoteBuddy.exe` (extracted):** `798BFCAA2F39D1CAC8B8B07A8FC590326114C901BA216CA4577A13F99D5DD430`
 
 ---
 
