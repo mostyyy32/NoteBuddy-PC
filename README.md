@@ -2,23 +2,22 @@
 
 **NoteBuddy** is a fast, 144Hz note-taking & PDF study studio built for Windows 10/11 and Graphic Pencil / stylus workflows — featuring silky Bezier supersampled ink, Audio-Synced Handwriting, Scientific Calculator & 2D Grapher, Instant Shape Snap + Angle Rotation Editor, Laser & Study Masking Tape, Customizable Notebook Covers, Dedicated Pencil & Rainbow Pen, Word-style Edit PDF mode, and automatic updates.
 
-> **Direct Download:** [**Download Latest Release (v1.7.5 for Windows)**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest)
+> **Direct Download:** [**Download Latest Release (v1.7.6 for Windows)**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest)
 
 ---
 
-## Highlights (v1.7.5)
+## Highlights (v1.7.6)
 
-- **Rebuilt Bezier Spline & 2.25× Supersampled Ink:** Eliminates ribbon pinching and pixelation across 1080p monitors & 400% zoom — SoftPaint, Fountain, Ballpoint, Calligraphy, Fineliner, and prismatic **Rainbow Pen**, plus a dedicated **Graphite Pencil** button right on the main toolbar!
-- **Audio-Synced Handwriting:** Record lectures inside any note and tap any word or stroke later with **🎧 Tap Ink** to jump right back to that exact moment in the audio.
-- **Instant Shape Snap + Angle Rotation Editor:** Snaps in ~210ms with a draggable rotation handle, line endpoint handles, `±15°` nudge buttons, and an exact degree slider/input.
-- **Scientific Calculator & 2D Grapher:** Floating draggable trig/log calculator and interactive multi-curve `f(x)` plotter that inserts formulas and crisp graphs straight into your notes.
-- **Laser Pointer, Study Masking Tape & Custom Covers:** Present with glowing laser trails, hide answers under interactive Study Tape (tap to peek!), and personalize notebooks with 9 designer cover templates.
+- **Fixed 3D Book Flip Mode:** Smooth 2-page & 1-page 3D leaf turning forward and backward without squashing or flicker, plus clean page-thumbnail notes in your library.
+- **Laser & Masking Tape Studios + Fixed Calligraphy Pen:** Upgraded Line/Dot Laser controls, Straight/Rectangle/Free smooth pill Study Tape with 6 patterns, and gap-free Calligraphy strokes.
+- **Rebuilt Bezier Spline & 2.25× Supersampled Ink:** Crisp SoftPaint, Fountain, Ballpoint, Calligraphy, Fineliner, and Rainbow Pen + dedicated toolbar Graphite Pencil.
+- **Audio-Synced Handwriting & Pro Sci-Calc:** Tap any stroke (`🎧 Tap Ink`) to jump to that moment in lecture audio (`-5s`/`+5s` seek & download), plus `2nd` trig functions and cached 2D Grapher.
 
 ---
 
 ## Installation Instructions (Windows 10 / 11)
 
-1. Open the [**Latest Release**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest) page and download **`NoteBuddy-PC-v1.7.5-Windows.zip`**.
+1. Open the [**Latest Release**](https://github.com/mostyyy32/NoteBuddy-PC/releases/latest) page and download **`NoteBuddy-PC-v1.7.6-Windows.zip`**.
 2. Verify the download integrity using the official SHA-256 checksum (optional, recommended).
 3. Right-click the `.zip` file → **Extract All...** into a folder (for example, `C:\Users\<YourName>\Apps\NoteBuddy`).
 4. Double-click **`NoteBuddy.exe`** to launch NoteBuddy.
@@ -31,13 +30,13 @@
 To confirm your downloaded file is official and unmodified, run this command in PowerShell:
 
 ```powershell
-Get-FileHash .\NoteBuddy-PC-v1.7.5-Windows.zip -Algorithm SHA256
+Get-FileHash .\NoteBuddy-PC-v1.7.6-Windows.zip -Algorithm SHA256
 ```
 
 Compare the output against [`SHA256SUMS.txt`](./SHA256SUMS.txt) and the Release notes:
 
-- **`NoteBuddy-PC-v1.7.5-Windows.zip`:** `C643BB3F45C14AF416136D385C345368D78ED159AC4A602758F6BE80B8452A81`
-- **`NoteBuddy.exe` (extracted):** `E3F2969C3A6CEF6B205A4FEFEA1D5882E357A51E18430C607789CBF379FB1DF3`
+- **`NoteBuddy-PC-v1.7.6-Windows.zip`:** `2C04BD12ED6C474DDD95813158F2634501F914DF5C315BF08AC6CC8701DD3A51`
+- **`NoteBuddy.exe` (extracted):** `8B2E7F94664AD893C0A154522F39C2898720B1277BEC76434B1C756126992B4A`
 
 ---
 
